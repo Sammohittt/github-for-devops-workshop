@@ -1,0 +1,12 @@
+   2 git stauts                                                                                     
+   3 git status                                                                                     
+   4 git commit -m "added testing file"                                                             
+   5 rm testing.py                                                                                  
+   6 git status                                                                                     
+   7 git restore testing.py                                                                         
+   8 ls                                                                                             
+   9 git status                                                                                     
+  10 clear                                                                                          
+  11 python .\testing.py                                                                            
+  12 history                                                                                        
+  13 clear  
